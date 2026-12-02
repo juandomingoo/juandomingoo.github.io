@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Propuesta de mejora · Portafolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="--accent: var(--u3)">
+  <nav class="nav">
+    <div class="wrap">
+      <a class="logo" href="index.html">Juan Domingo Pastorino <span>· Portafolio</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <ul>
+        <li><a href="index.html#unidad-1">Sonoras</a></li>
+        <li><a href="index.html#unidad-2">Físicas</a></li>
+        <li><a href="index.html#unidad-3">Gráficas</a></li>
+        <li><a class="active" href="propuesta.html">Propuesta</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="ficha-hero">
+    <div class="wrap">
+      <a class="back" href="index.html">← Volver al portafolio</a>
+      <p class="kicker u3" style="margin:18px 0 0">Examen final · Propuesta de mejora y plan de trabajo</p>
+      <h1>Atrapar la nube 2.0</h1>
+      <p class="lead">De una pieza en pantalla a una instalación interactiva: sumar el cuerpo, el sonido y los datos reales, uniendo lo aprendido en las tres unidades del taller.</p>
+      <div class="links-bar">
+        <a class="btn solid" href="atrapar-la-nube.html">Ver el proyecto actual</a>
+        <a class="btn" href="https://juandomingoo.github.io/atrapar-la-nube/" target="_blank" rel="noopener">Probar ↗</a>
+      </div>
+      <div class="facts">
+        <div><small>Proyecto base</small><span>Atrapar la nube · U3</span></div>
+        <div><small>Une</small><span>Sonido · Físico · Gráfico</span></div>
+        <div><small>Duración</small><span>6 semanas</span></div>
+        <div><small>Resultado</small><span>Instalación para exposición</span></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap ficha-grid">
+    <aside class="toc">
+      <a href="#por-que">Por qué este proyecto</a>
+      <a href="#diagnostico">Diagnóstico</a>
+      <a href="#mejoras">Mejoras</a>
+      <a href="#plan">Plan de trabajo</a>
+      <a href="#exito">Cómo medir el éxito</a>
+    </aside>
+
+    <article class="ficha-content">
+      <section id="por-que">
+        <h2>Por qué este proyecto</h2>
+        <p>Atrapar la nube es el trabajo más completo del semestre: tiene un relato (la camanchaca y el invento de Carlos Espinosa), una interacción con el cuerpo (la mano frente a la cámara) y un resultado visible (el desierto que florece). Pero hoy vive solo en una pantalla y lo usa una persona a la vez. La propuesta es llevarlo a una <b>instalación</b> donde se junten las tres unidades del taller: <b>sonido</b> (Unidad 1), <b>interfaz física</b> (Unidad 2) y <b>visión por computador y gráfica</b> (Unidad 3).</p>
+      </section>
+
+      <section id="diagnostico">
+        <h2>Diagnóstico: qué falla hoy</h2>
+        <table>
+          <tr><th>Problema observado</th><th>Por qué importa</th></tr>
+          <tr><td>El gesto del puño no siempre se entiende a la primera</td><td>La persona no sabe qué hacer y abandona antes de llegar al final</td></tr>
+          <tr><td>Depende de buena luz y de una cámara frontal</td><td>En una sala de exposición la detección de la mano falla</td></tr>
+          <tr><td>El sonido es solo ambiente</td><td>El agua que se atrapa no "se escucha", se pierde una capa de retroalimentación</td></tr>
+          <tr><td>La interacción es solo en pantalla</td><td>Falta la sensación física de tocar la malla y el agua</td></tr>
+          <tr><td>Es una experiencia individual</td><td>En una exposición mira mucha gente, pero juega una sola persona</td></tr>
+          <tr><td>Los datos son ilustrativos</td><td>No se aprende cuánta agua produce de verdad un atrapanieblas</td></tr>
+        </table>
+      </section>
+
+      <section id="mejoras">
+        <h2>Mejoras propuestas</h2>
+        <h3>1 · Aprender el gesto sin leer (Unidad 3)</h3>
+        <p>Un tutorial de 10 segundos con una mano animada que muestra "abre, gira, cierra", un aviso cuando la luz es mala y la cámara no ve la mano, y una respuesta inmediata en pantalla cada vez que el gesto se reconoce.</p>
+        <h3>2 · Escuchar el agua (Unidad 1)</h3>
+        <p>Usar la lógica del Sonógrafo: cada gota que baja por la malla suena como una nota de una escala pentatónica, más agua significa más notas, y el viento se escucha de izquierda a derecha según su dirección. Así la persona puede saber que lo está haciendo bien sin mirar las barras.</p>
+        <h3>3 · Una malla real (Unidad 2)</h3>
+        <p>Construir una malla física pequeña frente a la proyección, con un sensor de tacto o de inclinación conectado a un Arduino. Girar la malla de verdad orienta la malla virtual, y apretarla equivale al puño. La cámara queda como alternativa cuando no hay malla.</p>
+        <h3>4 · Modo cooperativo</h3>
+        <p>Detectar dos manos para que dos personas tiendan una malla cada una y llenen juntas el mismo estanque. Esto convierte la pieza en una experiencia social, más adecuada para una exposición.</p>
+        <h3>5 · Datos reales</h3>
+        <p>Investigar el rendimiento de atrapanieblas reales en Chile y mostrar al final cuántos litros "atrapó" la persona comparados con lo que produce una malla real en un día, citando la fuente.</p>
+      </section>
+
+      <section id="plan">
+        <h2>Plan de trabajo · 6 semanas</h2>
+        <table>
+          <tr><th>Semana</th><th>Tarea</th><th>Entregable</th></tr>
+          <tr><td>1</td><td>Pruebas con 5 usuarios de la versión actual y lista de problemas</td><td>Informe de testeo</td></tr>
+          <tr><td>2</td><td>Tutorial animado, aviso de luz y mejor reconocimiento del puño</td><td>Versión 1.1 publicada</td></tr>
+          <tr><td>3</td><td>Sonificación de las gotas y del viento</td><td>Versión 1.2 con sonido</td></tr>
+          <tr><td>4</td><td>Modo de dos manos y datos reales con su fuente</td><td>Versión 1.3</td></tr>
+          <tr><td>5</td><td>Malla física con Arduino conectada a la web</td><td>Prototipo físico</td></tr>
+          <tr><td>6</td><td>Segunda ronda de pruebas, ajustes y montaje</td><td>Instalación final y video</td></tr>
+        </table>
+      </section>
+
+      <section id="exito">
+        <h2>Cómo medir el éxito</h2>
+        <ul class="timeline">
+          <li><b>Comprensión</b>4 de cada 5 personas logran llenar el estanque sin ayuda.</li>
+          <li><b>Tiempo</b>Se entiende el gesto en menos de 15 segundos.</li>
+          <li><b>Aprendizaje</b>Al terminar, la persona puede explicar qué es la camanchaca y cómo funciona un atrapanieblas.</li>
+          <li><b>Robustez</b>Funciona con luz de sala de exposición y sin cámara gracias a la malla física.</li>
+        </ul>
+      </section>
+    </article>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <a href="atrapar-la-nube.html">← Atrapar la nube</a>
+      <a href="index.html">Volver al portafolio →</a>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
