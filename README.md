@@ -10,7 +10,8 @@ Portafolio web con todos los trabajos del taller, organizados por unidad. Cada p
 
 | Unidad | Proyecto | Ficha | Repositorio |
 |---|---|---|---|
-| 1 · Interfaces Sonoras | Botón interactivo (keyboard hack) | `boton-interactivo.html` | *(pendiente)* |
+| 1 · Interfaces Sonoras | Sonógrafo (sonificación de imágenes y datos) | `sonografo.html` | [proyectosonificacion](https://github.com/juandomingoo/proyectosonificacion) |
+| 1 · Otras entregas | Lámina, experiencia sonora, Max/MSP | (en la portada) | [portafolio-central](https://github.com/juandomingoo/portafolio-central) |
 | 2 · Interfaces Físicas | Misión Meteorito (controlador Arduino) | `mision-meteorito.html` | [controlador-fisico-entrega1](https://github.com/juandomingoo/controlador-fisico-entrega1) |
 | 3 · Interfaces Gráficas | Atrapar la nube (MediaPipe + Three.js) | `atrapar-la-nube.html` | [atrapar-la-nube](https://github.com/juandomingoo/atrapar-la-nube) |
 | 3 · Ejercicios | MediaPipe, AR.js y A-Frame | (en la portada) | [unidad-3-ejercicios](https://github.com/juandomingoo/unidad-3-ejercicios) |
@@ -31,7 +32,7 @@ Portafolio web con todos los trabajos del taller, organizados por unidad. Cada p
 
 ```
 ├── index.html               # portada con las 3 unidades
-├── boton-interactivo.html   # ficha Unidad 1
+├── sonografo.html           # ficha Unidad 1
 ├── mision-meteorito.html    # ficha Unidad 2
 ├── atrapar-la-nube.html     # ficha Unidad 3
 ├── css/style.css

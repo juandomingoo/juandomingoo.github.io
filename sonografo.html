@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonógrafo · Unidad 1 · Portafolio</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="--accent: var(--u1)">
+  <nav class="nav">
+    <div class="wrap">
+      <a class="logo" href="index.html">Juan Domingo Pastorino <span>· Portafolio</span></a>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+      <ul>
+        <li><a class="active" href="index.html#unidad-1">Sonoras</a></li>
+        <li><a href="index.html#unidad-2">Físicas</a></li>
+        <li><a href="index.html#unidad-3">Gráficas</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="ficha-hero">
+    <div class="wrap">
+      <a class="back" href="index.html#unidad-1">← Volver al portafolio</a>
+      <p class="kicker u1" style="margin:18px 0 0">Unidad 1 · Interfaces Sonoras · Sonificación de datos e imágenes</p>
+      <h1>Sonógrafo</h1>
+      <p class="lead">Un instrumento web para escuchar una imagen: una línea la recorre y cada fila de píxeles se convierte en una nota. También transforma una serie de datos en melodía.</p>
+      <div class="links-bar">
+        <a class="btn solid" href="https://juandomingoo.github.io/proyectosonificacion/" target="_blank" rel="noopener">Probar ↗</a>
+        <a class="btn" href="https://github.com/juandomingoo/proyectosonificacion" target="_blank" rel="noopener">Repositorio ↗</a>
+      </div>
+      <div class="facts">
+        <div><small>Unidad</small><span>1 · Sonoras</span></div>
+        <div><small>Autor</small><span>Juan Domingo Pastorino</span></div>
+        <div><small>Entrega</small><span>04 · Sonificación</span></div>
+        <div><small>Tecnología</small><span>Web Audio API · Canvas</span></div>
+      </div>
+
+      <!-- VIDEO: pega el link de YouTube o Google Drive dentro de data-video="" -->
+      <div class="video" data-video="">
+        <div class="pending"><img src="img/u1-sonografo.jpg" alt=""><div><b>Video próximamente</b>Registro del Sonógrafo en uso</div></div>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap ficha-grid">
+    <aside class="toc">
+      <a href="#concepto">Concepto</a>
+      <a href="#experiencia">Experiencia y público</a>
+      <a href="#mapeo">Mapeo sonoro</a>
+      <a href="#tecnologia">Tecnología</a>
+      <a href="#proceso">Proceso</a>
+    </aside>
+
+    <article class="ficha-content">
+      <section id="concepto">
+        <h2>Concepto</h2>
+        <p>¿Cómo suena una imagen? El Sonógrafo responde esa pregunta leyendo la imagen como si fuera una partitura. Una línea de escaneo la recorre de izquierda a derecha y, en cada instante, la columna de píxeles que toca se divide en bandas. Cada banda es una nota: <b>arriba agudo, abajo grave</b>, y el <b>brillo</b> decide qué tan fuerte suena. Es un espectrograma tocado al revés.</p>
+        <p>El mismo principio se aplica a los datos: una serie de números se transforma en una melodía donde los valores altos suenan agudos y los cambios bruscos se acentúan.</p>
+      </section>
+
+      <section id="experiencia">
+        <h2>Experiencia y público</h2>
+        <p>Pensado para cualquier persona que quiera explorar la sonificación como otra forma de leer información: en clases de arte, música o ciencia, o como herramienta para personas con baja visión. La experiencia es inmediata: eliges una imagen de ejemplo, subes una propia o te tomas una foto con la cámara, y la escuchas. Con un clic sobre la imagen saltas a ese punto, y un espectro en vivo muestra qué notas están sonando.</p>
+      </section>
+
+      <section id="mapeo">
+        <h2>Mapeo sonoro</h2>
+        <div class="diagram">
+          <div class="box">Imagen<small>píxeles</small></div><span class="arrow">→</span>
+          <div class="box">Escaneo<small>columna = tiempo</small></div><span class="arrow">→</span>
+          <div class="box">Bandas<small>fila = tono</small></div><span class="arrow">→</span>
+          <div class="box">Brillo<small>= volumen</small></div><span class="arrow">→</span>
+          <div class="box">Osciladores<small>+ eco + compresor</small></div>
+        </div>
+        <h3>Imagen → sonido</h3>
+        <table>
+          <tr><th>Variable visual</th><th>Parámetro sonoro</th></tr>
+          <tr><td>Posición horizontal</td><td>Tiempo</td></tr>
+          <tr><td>Altura (fila)</td><td>Tono (arriba agudo, abajo grave)</td></tr>
+          <tr><td>Brillo</td><td>Volumen de la nota</td></tr>
+          <tr><td>Modo Musical / Espectral</td><td>Escala pentatónica / frecuencias continuas</td></tr>
+        </table>
+        <h3>Datos → sonido</h3>
+        <table>
+          <tr><th>Variable</th><th>Parámetro sonoro</th></tr>
+          <tr><td>Valor</td><td>Altura de la nota</td></tr>
+          <tr><td>Orden</td><td>Tiempo</td></tr>
+          <tr><td>Posición en la serie</td><td>Paneo izquierda → derecha</td></tr>
+          <tr><td>Cambio brusco</td><td>Nota acentuada</td></tr>
+        </table>
+      </section>
+
+      <section id="tecnologia">
+        <h2>Tecnología</h2>
+        <table>
+          <tr><th>Tipo</th><th>Detalle</th></tr>
+          <tr><td>Sonido</td><td>Web Audio API: un oscilador por banda, compresor, eco por convolución, paneo y grabación</td></tr>
+          <tr><td>Imagen</td><td>Canvas 2D: lectura de píxeles, línea de escaneo y espectro en vivo</td></tr>
+          <tr><td>Cámara</td><td>getUserMedia (la foto se procesa localmente)</td></tr>
+          <tr><td>Publicación</td><td>GitHub Pages, un solo archivo HTML</td></tr>
+        </table>
+      </section>
+
+      <section id="proceso">
+        <h2>Proceso</h2>
+        <ul class="timeline">
+          <li><b>Versión 1</b>Primera entrega: 40 senoidales controladas por el brillo de la imagen. Funcionaba, pero sonaba como un zumbido poco musical y las imágenes claras saturaban.</li>
+          <li><b>Diagnóstico</b>Al revisarla aparecieron los problemas: no había escala, el volumen no se equilibraba, había que subir una imagen para probarla y faltaba la sonificación de datos.</li>
+          <li><b>Versión 2</b>Modo Musical en escala pentatónica, volumen normalizado por columna, umbral de contraste, imágenes de ejemplo, cámara, clic para saltar, espectro en vivo, eco y grabación.</li>
+          <li><b>Datos</b>Se agregó la pestaña Datos → sonido, con un mapeo documentado de cada variable.</li>
+        </ul>
+        <div class="gallery" style="margin-top:12px">
+          <figure><img src="img/u1-sonografo.jpg" alt="Sonógrafo escaneando una imagen"><figcaption>Escaneo de una imagen con espectro en vivo</figcaption></figure>
+          <figure><img src="img/u1-sonografo-datos.jpg" alt="Modo datos"><figcaption>Modo Datos → sonido</figcaption></figure>
+        </div>
+      </section>
+    </article>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <a href="index.html">← Volver al portafolio</a>
+      <a href="mision-meteorito.html">Siguiente: Misión Meteorito →</a>
+    </div>
+  </footer>
+  <script src="js/site.js"></script>
+</body>
+</html>
